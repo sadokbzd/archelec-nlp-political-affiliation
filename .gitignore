@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Large files
+*.sqlite
+*.zip
+
+# Do not upload extracted raw OCR text files if too heavy
+data/raw/arkindex_archelec/text_files/
+data/raw/arkindex_archelec/
+data/processed/ocr_texts/

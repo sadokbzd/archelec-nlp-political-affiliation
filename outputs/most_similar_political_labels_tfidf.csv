@@ -1,0 +1,67 @@
+label_1,label_2,cosine_similarity
+Parti socialiste,Parti socialiste;Mouvement des radicaux de gauche,0.8897554355982648
+Mouvement des radicaux de gauche,Parti socialiste,0.7376020587010906
+Mouvement des radicaux de gauche,Rassemblement pour la République,0.7326553971108638
+Mouvement des radicaux de gauche,Parti socialiste;Mouvement des radicaux de gauche,0.717555921812242
+Parti socialiste,Rassemblement pour la République,0.6897373065535247
+Parti communiste français,Parti socialiste,0.6896370086547379
+Parti socialiste;Mouvement des radicaux de gauche,Rassemblement pour la République,0.6607222693473521
+Parti communiste français,Parti socialiste;Mouvement des radicaux de gauche,0.6173550481039064
+Mouvement des radicaux de gauche,Parti communiste français,0.5413598538188452
+Parti communiste français,Rassemblement pour la République,0.5147587531104584
+Parti socialiste,Parti socialiste unifié,0.4749601622098626
+Mouvement des démocrates,Mouvement des radicaux de gauche,0.473053994853699
+Mouvement des démocrates,Rassemblement pour la République,0.47139076568061394
+Mouvement des démocrates,Parti socialiste,0.4387625803708271
+Parti socialiste unifié,Parti socialiste;Mouvement des radicaux de gauche,0.43668657711731235
+Mouvement des démocrates,Parti socialiste;Mouvement des radicaux de gauche,0.4261062328176278
+Mouvement des radicaux de gauche,Parti socialiste unifié,0.4129275243534022
+Mouvement des radicaux de gauche,Parti socialiste démocrate,0.39058773357827375
+Parti socialiste démocrate,Rassemblement pour la République,0.3895690798559362
+Parti socialiste,Parti socialiste démocrate,0.37472277304771395
+Parti socialiste démocrate,Parti socialiste;Mouvement des radicaux de gauche,0.3645436677411436
+Parti socialiste unifié,Rassemblement pour la République,0.36413542634743806
+Ligue communiste révolutionnaire,Parti socialiste unifié,0.3475860549997542
+Parti communiste français,Parti socialiste unifié,0.3386819680084594
+Ligue communiste révolutionnaire,Parti socialiste,0.32402602009980985
+Mouvement des démocrates,Parti communiste français,0.31414029778143526
+Ligue communiste révolutionnaire,Parti communiste français,0.30824455834019493
+Ligue communiste révolutionnaire,Parti socialiste;Mouvement des radicaux de gauche,0.2966870582263285
+Mouvement des démocrates,Parti socialiste démocrate,0.28703655126437155
+Mouvement des démocrates,Parti socialiste unifié,0.2827122535594199
+Ligue communiste révolutionnaire,Mouvement des radicaux de gauche,0.27446136540686034
+Parti communiste français,Parti socialiste démocrate,0.26459270640795934
+Ligue communiste révolutionnaire,Rassemblement pour la République,0.24349981484739414
+Parti socialiste démocrate,Parti socialiste unifié,0.24161725035240883
+Ligue communiste révolutionnaire,Mouvement des démocrates,0.18188166575852524
+Lutte ouvrière,Parti communiste français,0.17178295711767416
+Front national;Centre démocrate et républicain,Rassemblement pour la République,0.1716018084483716
+Parti des forces nouvelles,Rassemblement pour la République,0.17035837535094717
+Mouvement des radicaux de gauche,Parti des forces nouvelles,0.16170966311200888
+Lutte ouvrière,Parti socialiste,0.1607495879804784
+Parti des forces nouvelles,Parti socialiste,0.15901689936299485
+Ligue communiste révolutionnaire,Lutte ouvrière,0.15856458603812656
+Front national;Centre démocrate et républicain,Mouvement des radicaux de gauche,0.15567189212649998
+Ligue communiste révolutionnaire,Parti socialiste démocrate,0.15538727038933195
+Parti des forces nouvelles,Parti socialiste;Mouvement des radicaux de gauche,0.1551940141673535
+Lutte ouvrière,Parti socialiste;Mouvement des radicaux de gauche,0.14445214505262713
+Mouvement des démocrates,Parti des forces nouvelles,0.14344398965651392
+Front national;Centre démocrate et républicain,Parti socialiste,0.14190568515547325
+Front national;Centre démocrate et républicain,Parti socialiste;Mouvement des radicaux de gauche,0.1404240559791886
+Lutte ouvrière,Parti socialiste unifié,0.13807742140484805
+Lutte ouvrière,Mouvement des radicaux de gauche,0.13540074972539815
+Lutte ouvrière,Rassemblement pour la République,0.1309765549804774
+Parti communiste français,Parti des forces nouvelles,0.12663291933872275
+Parti des forces nouvelles,Parti socialiste unifié,0.11518212685800837
+Front national;Centre démocrate et républicain,Mouvement des démocrates,0.10354545290722118
+Front national;Centre démocrate et républicain,Parti communiste français,0.10191191115325289
+Front national;Centre démocrate et républicain,Parti socialiste unifié,0.10071094881790801
+Parti des forces nouvelles,Parti socialiste démocrate,0.10068202439864218
+Front national;Centre démocrate et républicain,Parti socialiste démocrate,0.0971712503631324
+Ligue communiste révolutionnaire,Parti des forces nouvelles,0.09223311364342372
+Lutte ouvrière,Mouvement des démocrates,0.08160558944606817
+Front national;Centre démocrate et républicain,Ligue communiste révolutionnaire,0.07234580024707989
+Lutte ouvrière,Parti socialiste démocrate,0.06416379012001405
+Front national;Centre démocrate et républicain,Parti des forces nouvelles,0.05951316066826818
+Lutte ouvrière,Parti des forces nouvelles,0.05147576546875162
+Front national;Centre démocrate et républicain,Lutte ouvrière,0.02896782278899955

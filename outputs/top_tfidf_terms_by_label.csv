@@ -1,0 +1,241 @@
+label,rank,term,mean_tfidf
+Front national;Centre démocrate et républicain,1,francais,0.08079350003497057
+Front national;Centre démocrate et républicain,2,enseignement,0.07936082534014384
+Front national;Centre démocrate et républicain,3,abord,0.07543742988536029
+Front national;Centre démocrate et républicain,4,rigoureuse,0.07250576296807563
+Front national;Centre démocrate et républicain,5,catastrophique,0.06717233214484652
+Front national;Centre démocrate et républicain,6,defendre,0.06692293759689903
+Front national;Centre démocrate et républicain,7,etes accord,0.06604957677070165
+Front national;Centre démocrate et républicain,8,etablir,0.06474102816325342
+Front national;Centre démocrate et républicain,9,famille,0.0634479402260974
+Front national;Centre démocrate et républicain,10,publiques,0.06300900087135833
+Front national;Centre démocrate et républicain,11,retablir,0.060715332515392066
+Front national;Centre démocrate et républicain,12,dix,0.05795905274208564
+Front national;Centre démocrate et républicain,13,france,0.05704487986862966
+Front national;Centre démocrate et républicain,14,doit,0.056624597840775094
+Front national;Centre démocrate et républicain,15,veritable,0.0560240449631392
+Front national;Centre démocrate et républicain,16,tation,0.05598500730659619
+Front national;Centre démocrate et républicain,17,choisir,0.0531623424771648
+Front national;Centre démocrate et républicain,18,activite,0.05274955493466289
+Front national;Centre démocrate et républicain,19,solutions,0.052704520906973744
+Front national;Centre démocrate et républicain,20,justice sociale,0.05149491115880782
+Ligue communiste révolutionnaire,1,travailleurs,0.1311613908484172
+Ligue communiste révolutionnaire,2,comment vie,0.10691079739970423
+Ligue communiste révolutionnaire,3,vie peut,0.10160582364268715
+Ligue communiste révolutionnaire,4,peut changer,0.0909763706532673
+Ligue communiste révolutionnaire,5,comment,0.0847108871032918
+Ligue communiste révolutionnaire,6,droit,0.08211383483763415
+Ligue communiste révolutionnaire,7,revendications,0.07003248758499608
+Ligue communiste révolutionnaire,8,changer,0.06941521090812586
+Ligue communiste révolutionnaire,9,tour,0.06896235972578393
+Ligue communiste révolutionnaire,10,vie,0.06482721568443389
+Ligue communiste révolutionnaire,11,socialisme,0.06364575980032101
+Ligue communiste révolutionnaire,12,voterez,0.06340910599884245
+Ligue communiste révolutionnaire,13,unite,0.06053836448482235
+Ligue communiste révolutionnaire,14,ouvriere,0.056858015307605723
+Ligue communiste révolutionnaire,15,faut,0.0566054662614355
+Ligue communiste révolutionnaire,16,peut,0.05531987434212568
+Ligue communiste révolutionnaire,17,unite ouvriere,0.05511316765184429
+Ligue communiste révolutionnaire,18,bourgeois,0.053017244777367224
+Ligue communiste révolutionnaire,19,travail,0.05220785291601471
+Ligue communiste révolutionnaire,20,sans,0.05052610897488255
+Lutte ouvrière,1,travailleurs,0.19922760968179007
+Lutte ouvrière,2,voter,0.16101977495852457
+Lutte ouvrière,3,petits,0.15123479552014105
+Lutte ouvrière,4,gauche,0.11306388969323415
+Lutte ouvrière,5,travailleuses,0.10855190134422217
+Lutte ouvrière,6,travailleuses travailleurs,0.10021634033686563
+Lutte ouvrière,7,contre,0.09659242807340958
+Lutte ouvrière,8,aussi,0.09410939623994778
+Lutte ouvrière,9,droite,0.093213966753896
+Lutte ouvrière,10,petits commercants,0.09207281023440048
+Lutte ouvrière,11,parti,0.08411291334730422
+Lutte ouvrière,12,dont,0.0790566781632375
+Lutte ouvrière,13,bombe,0.07766885527069947
+Lutte ouvrière,14,voter gauche,0.07733952866751583
+Lutte ouvrière,15,bombe atomique,0.07606048171047991
+Lutte ouvrière,16,atomique,0.07587590751540678
+Lutte ouvrière,17,meme,0.07501881594273833
+Lutte ouvrière,18,voter contre,0.07486386724677674
+Lutte ouvrière,19,doivent,0.07475482194289669
+Lutte ouvrière,20,commercants,0.07418302610600248
+Mouvement des démocrates,1,citoyen,0.09029339412090102
+Mouvement des démocrates,2,vie,0.08410036704969533
+Mouvement des démocrates,3,politique,0.07719929912098947
+Mouvement des démocrates,4,vivante,0.07011506341334624
+Mouvement des démocrates,5,doit,0.06526849768374206
+Mouvement des démocrates,6,democratie vivante,0.0646471747048296
+Mouvement des démocrates,7,respectee,0.055967230417999295
+Mouvement des démocrates,8,democratie,0.0531400508413533
+Mouvement des démocrates,9,france respectee,0.051712279864008774
+Mouvement des démocrates,10,mandats,0.051281384356483044
+Mouvement des démocrates,11,france,0.04953341545127488
+Mouvement des démocrates,12,liberte,0.04660356066099869
+Mouvement des démocrates,13,cumul,0.04333584630809111
+Mouvement des démocrates,14,morale,0.04308331607575589
+Mouvement des démocrates,15,cumul mandats,0.04285163009021693
+Mouvement des démocrates,16,partis,0.04241451409240429
+Mouvement des démocrates,17,citoyen responsable,0.04233086329444371
+Mouvement des démocrates,18,impot revenu,0.03992066388691173
+Mouvement des démocrates,19,limiter,0.03976604293863993
+Mouvement des démocrates,20,morale politique,0.0381218467847452
+Mouvement des radicaux de gauche,1,gauche,0.0611136484297999
+Mouvement des radicaux de gauche,2,radicaux,0.049503132604465955
+Mouvement des radicaux de gauche,3,radicaux gauche,0.03955876371663166
+Mouvement des radicaux de gauche,4,politique,0.03880867112623207
+Mouvement des radicaux de gauche,5,homme,0.03552250222424134
+Mouvement des radicaux de gauche,6,president,0.03126263288485671
+Mouvement des radicaux de gauche,7,vie,0.030985322978212937
+Mouvement des radicaux de gauche,8,candidat,0.029676807831037877
+Mouvement des radicaux de gauche,9,und,0.02956658534748248
+Mouvement des radicaux de gauche,10,economique,0.02912046600318048
+Mouvement des radicaux de gauche,11,ans,0.027769258081801227
+Mouvement des radicaux de gauche,12,changement,0.026774117272353386
+Mouvement des radicaux de gauche,13,developpement,0.025780470887254756
+Mouvement des radicaux de gauche,14,die,0.025660452960344242
+Mouvement des radicaux de gauche,15,liberte,0.025421633637660243
+Mouvement des radicaux de gauche,16,pouvoir,0.02539576503316369
+Mouvement des radicaux de gauche,17,mars,0.02531502659094663
+Mouvement des radicaux de gauche,18,region,0.025233554294667983
+Mouvement des radicaux de gauche,19,circonscription,0.02476247605809669
+Mouvement des radicaux de gauche,20,societe,0.02430514358679646
+Parti communiste français,1,changement,0.08102304654969635
+Parti communiste français,2,union,0.07371440920433679
+Parti communiste français,3,communistes,0.06286033225721614
+Parti communiste français,4,communiste,0.06169901573140744
+Parti communiste français,5,programme,0.059111990153049396
+Parti communiste français,6,mars,0.048620546242205895
+Parti communiste français,7,programme commun,0.048542053643048345
+Parti communiste français,8,commun,0.047789984354066846
+Parti communiste français,9,voter,0.04300420897848318
+Parti communiste français,10,politique,0.04223029892443923
+Parti communiste français,11,bon,0.04120775817590116
+Parti communiste français,12,union changement,0.04051663278644485
+Parti communiste français,13,faut,0.03843142063157999
+Parti communiste français,14,voix,0.03705806518476965
+Parti communiste français,15,changer,0.03677466833975929
+Parti communiste français,16,voulez,0.03622461877687676
+Parti communiste français,17,riches,0.03584277739019653
+Parti communiste français,18,ans,0.03379012177298585
+Parti communiste français,19,possible,0.03326218658713976
+Parti communiste français,20,payer,0.033087180669901184
+Parti des forces nouvelles,1,demandons,0.11054530553130754
+Parti des forces nouvelles,2,montrez,0.102440093745532
+Parti des forces nouvelles,3,referendum,0.10130210833838053
+Parti des forces nouvelles,4,greve,0.09713059447529067
+Parti des forces nouvelles,5,politique,0.08795156200109837
+Parti des forces nouvelles,6,charte,0.08654604536335105
+Parti des forces nouvelles,7,immigration,0.08388380073228789
+Parti des forces nouvelles,8,droite,0.07928033600539722
+Parti des forces nouvelles,9,charte immigration,0.07724661947286504
+Parti des forces nouvelles,10,mesure,0.07358961644932244
+Parti des forces nouvelles,11,afrique,0.07354753751184837
+Parti des forces nouvelles,12,francais,0.0730745426843591
+Parti des forces nouvelles,13,instauration,0.07280710762164146
+Parti des forces nouvelles,14,principe,0.06863170547421586
+Parti des forces nouvelles,15,embauche,0.06863170547421586
+Parti des forces nouvelles,16,immigres,0.06600750483323375
+Parti des forces nouvelles,17,concerne,0.06576854971012067
+Parti des forces nouvelles,18,syndicats,0.06537843145262962
+Parti des forces nouvelles,19,interdiction,0.06329769087262355
+Parti des forces nouvelles,20,tour,0.05728962859286056
+Parti socialiste,1,vie,0.04188252294777271
+Parti socialiste,2,gauche,0.041218198846562595
+Parti socialiste,3,ans,0.03976421217332478
+Parti socialiste,4,politique,0.03640018506183975
+Parti socialiste,5,programme,0.03276339451334886
+Parti socialiste,6,maire,0.03225536107482507
+Parti socialiste,7,mars,0.029855056702498356
+Parti socialiste,8,vivre,0.029749744795088177
+Parti socialiste,9,socialiste,0.029683691798910495
+Parti socialiste,10,commun,0.029067352131657564
+Parti socialiste,11,changement,0.028970079690382046
+Parti socialiste,12,depuis,0.028634464653720174
+Parti socialiste,13,socialistes,0.02852898804534922
+Parti socialiste,14,die,0.027058104586964875
+Parti socialiste,15,programme commun,0.026780127852402358
+Parti socialiste,16,pouvoir,0.025354978957686545
+Parti socialiste,17,changer,0.025081465429405925
+Parti socialiste,18,changer vie,0.02486112001612113
+Parti socialiste,19,circonscription,0.024135129885655904
+Parti socialiste,20,conseiller,0.023892746864294923
+Parti socialiste démocrate,1,europe,0.06752120833656161
+Parti socialiste démocrate,2,plan,0.06114748532600739
+Parti socialiste démocrate,3,sociales,0.05217851416614615
+Parti socialiste démocrate,4,doit,0.04886062460617169
+Parti socialiste démocrate,5,liberte,0.04864388391873461
+Parti socialiste démocrate,6,travail,0.04439674653572627
+Parti socialiste démocrate,7,produire,0.04349438246375413
+Parti socialiste démocrate,8,politique,0.04246550605454439
+Parti socialiste démocrate,9,francais,0.041899200024438275
+Parti socialiste démocrate,10,democratie,0.03992191435404907
+Parti socialiste démocrate,11,croissance,0.039657794645831156
+Parti socialiste démocrate,12,sociale democratie,0.03936842619550517
+Parti socialiste démocrate,13,sera,0.03908692806568435
+Parti socialiste démocrate,14,france,0.03891821842261175
+Parti socialiste démocrate,15,charges,0.03885567374645011
+Parti socialiste démocrate,16,quotidien,0.03853783316105979
+Parti socialiste démocrate,17,charges sociales,0.03772837689557285
+Parti socialiste démocrate,18,productions,0.03770111854321388
+Parti socialiste démocrate,19,entreprises,0.03712919492813553
+Parti socialiste démocrate,20,emploi,0.03681706842239236
+Parti socialiste unifié,1,autogestionnaire,0.13090108129474165
+Parti socialiste unifié,2,front,0.10604513936309803
+Parti socialiste unifié,3,front autogestionnaire,0.09482638758267335
+Parti socialiste unifié,4,nucleaire,0.07497529242144571
+Parti socialiste unifié,5,ecologie,0.06636517229711815
+Parti socialiste unifié,6,controle,0.06353585662279218
+Parti socialiste unifié,7,droits femmes,0.06061720025680265
+Parti socialiste unifié,8,produire,0.06056660041697436
+Parti socialiste unifié,9,droits,0.05987319705883442
+Parti socialiste unifié,10,autogestion,0.059589423393931126
+Parti socialiste unifié,11,populaire,0.05893347290120534
+Parti socialiste unifié,12,four,0.05580005992260098
+Parti socialiste unifié,13,femmes,0.054891678372569516
+Parti socialiste unifié,14,societe,0.05423102834084572
+Parti socialiste unifié,15,travail,0.05328936917228089
+Parti socialiste unifié,16,autrement,0.04980019261644593
+Parti socialiste unifié,17,travailleurs,0.04899022964113074
+Parti socialiste unifié,18,production,0.04402872325651713
+Parti socialiste unifié,19,socialisme,0.04351502555342385
+Parti socialiste unifié,20,controle populaire,0.042345743944430615
+Parti socialiste;Mouvement des radicaux de gauche,1,vie,0.05017485195224418
+Parti socialiste;Mouvement des radicaux de gauche,2,ans,0.042220813662021725
+Parti socialiste;Mouvement des radicaux de gauche,3,gauche,0.0408627890719373
+Parti socialiste;Mouvement des radicaux de gauche,4,maire,0.04078102334321469
+Parti socialiste;Mouvement des radicaux de gauche,5,politique,0.036702950095071726
+Parti socialiste;Mouvement des radicaux de gauche,6,conseiller,0.036631091714021215
+Parti socialiste;Mouvement des radicaux de gauche,7,depuis,0.0291870090994899
+Parti socialiste;Mouvement des radicaux de gauche,8,emplois,0.028061853422000935
+Parti socialiste;Mouvement des radicaux de gauche,9,vivre,0.027943233261830742
+Parti socialiste;Mouvement des radicaux de gauche,10,general,0.027343382354838863
+Parti socialiste;Mouvement des radicaux de gauche,11,commun,0.026282902813650484
+Parti socialiste;Mouvement des radicaux de gauche,12,candidat,0.026161658477635442
+Parti socialiste;Mouvement des radicaux de gauche,13,changement,0.02606839937126127
+Parti socialiste;Mouvement des radicaux de gauche,14,programme,0.025865983470169975
+Parti socialiste;Mouvement des radicaux de gauche,15,circonscription,0.02579693622348496
+Parti socialiste;Mouvement des radicaux de gauche,16,mars,0.025077931961145036
+Parti socialiste;Mouvement des radicaux de gauche,17,pouvoir,0.024764506843693704
+Parti socialiste;Mouvement des radicaux de gauche,18,augmentation,0.024665362803336383
+Parti socialiste;Mouvement des radicaux de gauche,19,creation,0.024112711774744444
+Parti socialiste;Mouvement des radicaux de gauche,20,retraite,0.024071064152244075
+Rassemblement pour la République,1,liberte,0.05394618970766802
+Rassemblement pour la République,2,france,0.04376362256801621
+Rassemblement pour la République,3,majorite,0.04243198380844793
+Rassemblement pour la République,4,progres,0.03706897272662338
+Rassemblement pour la République,5,union majorite,0.03635476604041894
+Rassemblement pour la République,6,personnes,0.032395185112326697
+Rassemblement pour la République,7,politique,0.029318755044269614
+Rassemblement pour la République,8,francais,0.0286311624741233
+Rassemblement pour la République,9,societe,0.02838378821503777
+Rassemblement pour la République,10,vie,0.02819892986745754
+Rassemblement pour la République,11,participation,0.02752094984449994
+Rassemblement pour la République,12,circonscription,0.027361216692640657
+Rassemblement pour la République,13,securite,0.027232820531035516
+Rassemblement pour la République,14,republique,0.026923686934693613
+Rassemblement pour la République,15,candidat,0.026791397935423997
+Rassemblement pour la République,16,nationale,0.026677877284807017
+Rassemblement pour la République,17,choix,0.026115296832377573
+Rassemblement pour la République,18,ans,0.02552328560797643
+Rassemblement pour la République,19,voulons,0.024906987697193125
+Rassemblement pour la République,20,depuis,0.024853736167623264
